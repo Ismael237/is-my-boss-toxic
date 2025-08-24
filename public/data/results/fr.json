@@ -1,0 +1,46 @@
+{
+  "results": {
+    "boss-normal": {
+      "range": "0-10",
+      "title": "Boss Normal 💚",
+      "subtitle": "Gardez-le précieusement !",
+      "description": "Votre boss fait partie des rares qui n'empoisonnent pas la vie de leurs équipes.",
+      "advice": "Ne changez rien, profitez-en pour évoluer.",
+      "gif": "success-celebration",
+      "shareText": "J'ai testé mon boss : il n'est pas toxique ! 🎉 Incroyable mais vrai"
+    },
+    "red-flags": {
+      "range": "11-20",
+      "title": "Red Flags 🟡",
+      "subtitle": "Petit souci en vue",
+      "description": "Des comportements discutables apparaissent. Rien de toxique encore, à surveiller.",
+      "advice": "Commencez à regarder ailleurs, au cas où.",
+      "gif": "warning-alert",
+      "shareText": "Mon boss montre des red flags 🚩 Des recruteurs ?"
+    },
+    "boss-toxique": {
+      "range": "21-30",
+      "title": "Boss Toxique 🟠",
+      "subtitle": "Alerte orange !",
+      "description": "Bienvenue dans le club des managers toxiques. Il est peut-être temps de bouger.",
+      "advice": "Mettez à jour votre CV et activez votre réseau.",
+      "gif": "escape-plan",
+      "shareText": "Test officiel : mon boss EST toxique 😱 Qui recrute ?"
+    },
+    "fuyez": {
+      "range": "31-40",
+      "title": "FUYEZ ! 🔴",
+      "subtitle": "Évacuation immédiate",
+      "description": "Félicitations, vous travaillez pour un cauchemar certifié.",
+      "advice": "Démission rapide : votre santé mentale est prioritaire.",
+      "gif": "running-away",
+      "shareText": "HELP! Mon boss est officiellement un psychopathe 🆘 Je fuis demain !"
+    }
+  },
+  "funFacts": [
+    "85% des salariés ont déjà rêvé de la démission de leur boss",
+    "Le micromanagement cause 23% des burn-outs",
+    "73% des managers n'ont jamais eu de vraie formation",
+    "Un mauvais boss enlève 2 ans de vie (presque vrai)"
+  ]
+}
