@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "totalQuestions": 24,
+    "categories": ["communication", "controle", "respect", "equite"],
+    "lastUpdated": "2025-08-24"
+  },
+  "categories": {
+    "communication": { "name": "Communication", "description": "Comment votre boss communique", "weight": 1, "icon": "message-square" },
+    "controle": { "name": "Contrôle", "description": "Micromanagement & surveillance", "weight": 1, "icon": "scan" },
+    "respect": { "name": "Respect", "description": "Limites et comportement", "weight": 1, "icon": "heart" },
+    "equite": { "name": "Équité", "description": "Égalité et favoritisme", "weight": 1, "icon": "scales" }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "category": "communication",
+      "question": "Votre boss vous envoie des messages après 20h...",
+      "options": [
+        { "text": "Jamais, il respecte ma vie privée", "score": 0, "severity": "healthy" },
+        { "text": "Rarement, seulement en cas d'urgence", "score": 1, "severity": "acceptable" },
+        { "text": "Parfois, puis s'excuse", "score": 2, "severity": "warning" },
+        { "text": "Souvent, s'attend à ma disponibilité", "score": 3, "severity": "toxic" },
+        { "text": "Tous les jours, même le week-end", "score": 4, "severity": "extreme" }
+      ]
+    },
+    {
+      "id": "q2",
+      "category": "respect",
+      "question": "En réunion, quand vous proposez une idée...",
+      "options": [
+        { "text": "Écoute et rebondit", "score": 0, "severity": "healthy" },
+        { "text": "Pose des questions constructives", "score": 1, "severity": "acceptable" },
+        { "text": "Reste neutre, poker face", "score": 2, "severity": "warning" },
+        { "text": "Critique systématiquement", "score": 3, "severity": "toxic" },
+        { "text": "Coupe la parole ou ignore", "score": 4, "severity": "extreme" }
+      ]
+    },
+    {
+      "id": "q3",
+      "category": "equite",
+      "question": "Traite-t-il différemment les membres de l'équipe ?",
+      "options": [
+        { "text": "Non, équité parfaite", "score": 0, "severity": "healthy" },
+        { "text": "Quelques différences mineures", "score": 1, "severity": "acceptable" },
+        { "text": "Favoritisme léger visible", "score": 2, "severity": "warning" },
+        { "text": "Chouchous évidents", "score": 3, "severity": "toxic" },
+        { "text": "Discrimination assumée", "score": 4, "severity": "extreme" }
+      ]
+    },
+    {
+      "id": "q4",
+      "category": "controle",
+      "question": "Surveillance de l'écran/activité...",
+      "options": [
+        { "text": "Jamais, il fait confiance", "score": 0, "severity": "healthy" },
+        { "text": "Très rarement, par curiosité", "score": 1, "severity": "acceptable" },
+        { "text": "De temps en temps, discrètement", "score": 2, "severity": "warning" },
+        { "text": "Régulièrement, derrière moi", "score": 3, "severity": "toxic" },
+        { "text": "En permanence, avec logiciel", "score": 4, "severity": "extreme" }
+      ]
+    },
+    {
+      "id": "q5",
+      "category": "respect",
+      "question": "Quand vous faites une erreur...",
+      "options": [
+        { "text": "Aide à comprendre et corriger", "score": 0, "severity": "healthy" },
+        { "text": "Discussion privée et constructive", "score": 1, "severity": "acceptable" },
+        { "text": "Mention factuelle", "score": 2, "severity": "warning" },
+        { "text": "Reproches en public", "score": 3, "severity": "toxic" },
+        { "text": "Crie et humilie", "score": 4, "severity": "extreme" }
+      ]
+    },
+    {"id":"q6","category":"communication","question":"Donne-t-il des feedbacks clairs et réguliers ?","options":[{"text":"Oui, avec exemples utiles","score":0,"severity":"healthy"},{"text":"Plutôt, parfois vagues","score":1,"severity":"acceptable"},{"text":"Souvent flous","score":2,"severity":"warning"},{"text":"Très critiques sans solutions","score":3,"severity":"toxic"},{"text":"Feedbacks humiliants","score":4,"severity":"extreme"}]},
+    {"id":"q7","category":"communication","question":"Change-t-il d'avis sans prévenir ?","options":[{"text":"Rarement, il prévient","score":0,"severity":"healthy"},{"text":"Parfois, avec raisons","score":1,"severity":"acceptable"},{"text":"Souvent, sans contexte","score":2,"severity":"warning"},{"text":"Régulièrement, blame l'équipe","score":3,"severity":"toxic"},{"text":"Constamment, chaos total","score":4,"severity":"extreme"}]},
+    {"id":"q8","category":"communication","question":"Utilise-t-il un ton respectueux par écrit ?","options":[{"text":"Toujours","score":0,"severity":"healthy"},{"text":"La plupart du temps","score":1,"severity":"acceptable"},{"text":"Tonalité sèche parfois","score":2,"severity":"warning"},{"text":"Sarcastique ou passif-agressif","score":3,"severity":"toxic"},{"text":"Insultant / agressif","score":4,"severity":"extreme"}]},
+    {"id":"q9","category":"communication","question":"Vous coupe-t-il systématiquement la parole ?","options":[{"text":"Non, il laisse finir","score":0,"severity":"healthy"},{"text":"Rarement","score":1,"severity":"acceptable"},{"text":"Parfois","score":2,"severity":"warning"},{"text":"Souvent","score":3,"severity":"toxic"},{"text":"Toujours, impose son point","score":4,"severity":"extreme"}]},
+    {"id":"q10","category":"communication","question":"Donne-t-il des informations contradictoires ?","options":[{"text":"Non, messages cohérents","score":0,"severity":"healthy"},{"text":"Occasionnellement","score":1,"severity":"acceptable"},{"text":"Régulièrement","score":2,"severity":"warning"},{"text":"Souvent, crée la confusion","score":3,"severity":"toxic"},{"text":"Constamment, impossible de suivre","score":4,"severity":"extreme"}]},
+    {"id":"q11","category":"controle","question":"Demande-t-il d'être en copie de tous vos mails ?","options":[{"text":"Non, seulement si utile","score":0,"severity":"healthy"},{"text":"Parfois pour contexte","score":1,"severity":"acceptable"},{"text":"Souvent, sans nécessité","score":2,"severity":"warning"},{"text":"Quasi tout le temps","score":3,"severity":"toxic"},{"text":"Obligatoire systématiquement","score":4,"severity":"extreme"}]},
+    {"id":"q12","category":"controle","question":"Vérifie-t-il chaque détail de votre travail ?","options":[{"text":"Non, confiance et autonomie","score":0,"severity":"healthy"},{"text":"Quelques points clés","score":1,"severity":"acceptable"},{"text":"Souvent minutieux","score":2,"severity":"warning"},{"text":"Micromanagement constant","score":3,"severity":"toxic"},{"text":"Refait votre travail","score":4,"severity":"extreme"}]},
+    {"id":"q13","category":"controle","question":"Impose-t-il sa présence (visio/bureau) en continu ?","options":[{"text":"Non, flexible","score":0,"severity":"healthy"},{"text":"Parfois selon besoins","score":1,"severity":"acceptable"},{"text":"Souvent demandé","score":2,"severity":"warning"},{"text":"Exige une surveillance continue","score":3,"severity":"toxic"},{"text":"Toujours, contrôle total","score":4,"severity":"extreme"}]},
+    {"id":"q14","category":"controle","question":"Exige-t-il des mises à jour très fréquentes ?","options":[{"text":"Points réguliers raisonnables","score":0,"severity":"healthy"},{"text":"Un peu plus que la moyenne","score":1,"severity":"acceptable"},{"text":"Plusieurs fois par jour","score":2,"severity":"warning"},{"text":"Toutes les heures","score":3,"severity":"toxic"},{"text":"Toutes les 10 minutes","score":4,"severity":"extreme"}]},
+    {"id":"q15","category":"controle","question":"Consulte-t-il vos horaires/disponibilités au-delà du pro ?","options":[{"text":"Non, respecte la vie privée","score":0,"severity":"healthy"},{"text":"Occasionnellement pour planifier","score":1,"severity":"acceptable"},{"text":"Souvent curieux","score":2,"severity":"warning"},{"text":"Demande des preuves (captures, partages)","score":3,"severity":"toxic"},{"text":"Suit vos mouvements","score":4,"severity":"extreme"}]},
+    {"id":"q16","category":"respect","question":"Reconnaît-il votre travail ?","options":[{"text":"Oui, régulièrement","score":0,"severity":"healthy"},{"text":"Parfois","score":1,"severity":"acceptable"},{"text":"Rarement","score":2,"severity":"warning"},{"text":"Jamais, s'attribue le mérite","score":3,"severity":"toxic"},{"text":"Dénigre vos résultats","score":4,"severity":"extreme"}]},
+    {"id":"q17","category":"respect","question":"Respecte-t-il vos limites horaires ?","options":[{"text":"Toujours","score":0,"severity":"healthy"},{"text":"La plupart du temps","score":1,"severity":"acceptable"},{"text":"Parfois non","score":2,"severity":"warning"},{"text":"Souvent non","score":3,"severity":"toxic"},{"text":"Jamais","score":4,"severity":"extreme"}]},
+    {"id":"q18","category":"respect","question":"Fait-il des remarques sur votre personne (non pro) ?","options":[{"text":"Jamais","score":0,"severity":"healthy"},{"text":"Rarement","score":1,"severity":"acceptable"},{"text":"Parfois","score":2,"severity":"warning"},{"text":"Souvent","score":3,"severity":"toxic"},{"text":"Régulièrement offensantes","score":4,"severity":"extreme"}]},
+    {"id":"q19","category":"respect","question":"Accepte-t-il les désaccords ?","options":[{"text":"Oui, ouvert au débat","score":0,"severity":"healthy"},{"text":"Plutôt","score":1,"severity":"acceptable"},{"text":"Peu","score":2,"severity":"warning"},{"text":"Prend comme une attaque","score":3,"severity":"toxic"},{"text":"Sanctionne les désaccords","score":4,"severity":"extreme"}]},
+    {"id":"q20","category":"equite","question":"Distribue-t-il équitablement les opportunités ?","options":[{"text":"Oui, critères clairs","score":0,"severity":"healthy"},{"text":"Globalement oui","score":1,"severity":"acceptable"},{"text":"Quelques biais visibles","score":2,"severity":"warning"},{"text":"Favoritisme régulier","score":3,"severity":"toxic"},{"text":"Toujours les mêmes favorisés","score":4,"severity":"extreme"}]},
+    {"id":"q21","category":"equite","question":"Applique-t-il les règles de la même façon ?","options":[{"text":"Toujours","score":0,"severity":"healthy"},{"text":"La plupart du temps","score":1,"severity":"acceptable"},{"text":"Selon la personne","score":2,"severity":"warning"},{"text":"Deux poids, deux mesures","score":3,"severity":"toxic"},{"text":"Règles sur mesure pour ses préférés","score":4,"severity":"extreme"}]},
+    {"id":"q22","category":"equite","question":"Crédite-t-il les bonnes personnes pour le travail ?","options":[{"text":"Oui, systématiquement","score":0,"severity":"healthy"},{"text":"Souvent","score":1,"severity":"acceptable"},{"text":"Parfois oublie","score":2,"severity":"warning"},{"text":"S'attribue le travail d'autrui","score":3,"severity":"toxic"},{"text":"Efface le mérite des autres","score":4,"severity":"extreme"}]},
+    {"id":"q23","category":"equite","question":"Accorde-t-il les augmentations/bonus équitablement ?","options":[{"text":"Oui, critères transparents","score":0,"severity":"healthy"},{"text":"Plutôt équitable","score":1,"severity":"acceptable"},{"text":"Biais notables","score":2,"severity":"warning"},{"text":"Favoritisme assumé","score":3,"severity":"toxic"},{"text":"Décisions arbitraires","score":4,"severity":"extreme"}]},
+    {"id":"q24","category":"equite","question":"Fait-il des blagues déplacées ?","options":[{"text":"Jamais","score":0,"severity":"healthy"},{"text":"Très rarement","score":1,"severity":"acceptable"},{"text":"Parfois","score":2,"severity":"warning"},{"text":"Souvent","score":3,"severity":"toxic"},{"text":"Régulièrement offensantes","score":4,"severity":"extreme"}]}
+  ]
+}

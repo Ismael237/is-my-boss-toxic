@@ -1,0 +1,46 @@
+{
+  "results": {
+    "boss-normal": {
+      "range": "0-10",
+      "title": "Normal Boss 💚",
+      "subtitle": "Keep them, they're rare!",
+      "description": "Your boss is among the 15% who aren't driving their team crazy. Enjoy the serenity and grow.",
+      "advice": "Don't change a thing. You're living the dream.",
+      "gif": "success-celebration",
+      "shareText": "I tested my boss: not toxic! 🎉 Unbelievable but true"
+    },
+    "red-flags": {
+      "range": "11-20",
+      "title": "Red Flags 🟡",
+      "subtitle": "We got a little problem",
+      "description": "Some questionable behaviors are showing up. Not toxic yet, but watch closely.",
+      "advice": "Quietly start looking around, just in case.",
+      "gif": "warning-alert",
+      "shareText": "My boss shows red flags 🚩 Any good recruiters out there?"
+    },
+    "boss-toxique": {
+      "range": "21-30",
+      "title": "Toxic Boss 🟠",
+      "subtitle": "Orange alert! Mental health at risk",
+      "description": "Welcome to the club of toxic managers. Time to move on.",
+      "advice": "Update your resume and ping your network.",
+      "gif": "escape-plan",
+      "shareText": "Official test: my boss IS toxic 😱 Who's hiring?"
+    },
+    "fuyez": {
+      "range": "31-40",
+      "title": "RUN! 🔴",
+      "subtitle": "Code red! Immediate evacuation!",
+      "description": "Congrats, you work for a certified nightmare. Top 5% worst managers.",
+      "advice": "Resign ASAP. Your mental health matters.",
+      "gif": "running-away",
+      "shareText": "HELP! My boss is officially a psychopath 🆘 I'm out tomorrow!"
+    }
+  },
+  "funFacts": [
+    "85% of employees have dreamed of their boss resigning",
+    "Micromanagement causes 23% of burnouts",
+    "73% of managers never had proper training",
+    "A bad boss subtracts 2 years of life (almost true)"
+  ]
+}
