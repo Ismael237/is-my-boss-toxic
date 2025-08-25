@@ -14,7 +14,7 @@ type Props = {
 
 export function QuizCard({ question, onSelect, currentIndex, total }: Props) {
   return (
-    <Card>
+    <Card className="shadow-sm border-border/60">
       <CardHeader>
         <CardTitle>
           {currentIndex + 1} / {total}
@@ -22,10 +22,20 @@ export function QuizCard({ question, onSelect, currentIndex, total }: Props) {
         <CardDescription className="capitalize">{question.category}</CardDescription>
       </CardHeader>
       <CardContent>
-        <p className="mb-4 text-lg font-medium">{question.question}</p>
-        <div className="grid gap-2">
+        <p className="mb-6 text-lg font-medium text-center">{question.question}</p>
+        <div className="grid gap-2 place-items-center text-center">
           {question.options.map((opt, i) => (
-            <Button key={i} variant="outline" className={cn('justify-start')} onClick={() => onSelect(opt, i)}>
+            <Button
+              key={i}
+              variant="outline"
+              aria-label={opt.text}
+              className={cn(
+                'w-fit max-w-full justify-center cursor-pointer transition-all duration-200 whitespace-normal',
+                'hover:translate-x-0.5 hover:border-primary hover:bg-primary/5',
+                'active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-primary/40'
+              )}
+              onClick={() => onSelect(opt, i)}
+            >
               {opt.text}
             </Button>
           ))}

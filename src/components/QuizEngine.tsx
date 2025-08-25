@@ -57,6 +57,17 @@ export function QuizEngine({ locale }: { locale: string }) {
   const total = bundle.questions?.questions.length ?? 0;
   const hasCompleted = useMemo(() => answers.length === total && total > 0, [answers.length, total]);
 
+  // Ensure indices and answers align with the loaded total (e.g., after content updates)
+  useEffect(() => {
+    if (total <= 0) return;
+    if (current >= total) {
+      setCurrent(Math.max(0, total - 1));
+    }
+    if (answers.length > total) {
+      setAnswers((prev) => prev.slice(0, total));
+    }
+  }, [total, current, answers.length, setAnswers, setCurrent]);
+
   function onSelect(option: QuestionOption) {
     const next = [...answers];
     next[current] = option.score;
@@ -71,18 +82,23 @@ export function QuizEngine({ locale }: { locale: string }) {
   }
 
   if (!bundle.questions || !bundle.results) {
-    return <div>Loading...</div>;
+    return (
+      <div className="h-40 flex flex-col items-center justify-center gap-3 text-center">
+        <div className="h-6 w-6 rounded-full border-2 border-muted-foreground/30 border-t-primary animate-spin" aria-hidden />
+        <p className="text-sm text-muted-foreground">Chargement…</p>
+      </div>
+    );
   }
 
   // minimal non-blocking notice will render below if needed
 
   if (resumePrompted) {
     return (
-      <div className="space-y-4">
+      <div className="min-h-40 flex flex-col items-center justify-center gap-3 text-center">
         <p className="text-sm">Reprendre votre quiz ?</p>
         <div className="flex gap-2">
-          <Button onClick={() => setResumePrompted(false)}>Resume</Button>
-          <Button variant="outline" onClick={restart}>Restart</Button>
+          <Button onClick={() => setResumePrompted(false)} className="cursor-pointer">Continuer</Button>
+          <Button variant="outline" onClick={restart} className="cursor-pointer">Recommencer</Button>
         </div>
       </div>
     );
@@ -91,10 +107,10 @@ export function QuizEngine({ locale }: { locale: string }) {
   if (hasCompleted) {
     const scoreKey = Engine.calculateScoreKey(answers);
     return (
-      <div className="space-y-4">
-        <p className="text-base">Quiz completed!</p>
+      <div className="min-h-40 flex flex-col items-center justify-center gap-3 text-center">
+        <p className="text-base font-medium">Quiz terminé !</p>
         <Link href={`/${bundle.localeUsed ?? locale}/results/${scoreKey}`}>
-          <Button>See result</Button>
+          <Button size="lg" className="cursor-pointer">Voir le résultat</Button>
         </Link>
       </div>
     );
@@ -111,13 +127,6 @@ export function QuizEngine({ locale }: { locale: string }) {
         </div>
       )}
       <QuizCard question={q} currentIndex={current} total={total} onSelect={onSelect} />
-      <div className="flex items-center justify-between">
-        <Button variant="outline" onClick={() => setCurrent(Math.max(0, current - 1))} disabled={current === 0}>Previous</Button>
-        <div className="text-sm text-muted-foreground">
-          {current + 1} / {total}
-        </div>
-        <Button onClick={() => setCurrent(Math.min(total - 1, current + 1))} disabled={current >= total - 1}>Next</Button>
-      </div>
       {showAd && <AdBanner />}
     </div>
   );
