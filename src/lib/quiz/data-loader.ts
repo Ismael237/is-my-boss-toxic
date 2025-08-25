@@ -9,7 +9,8 @@ export type LoadedQuizBundle = {
 };
 
 async function fetchJson<T>(path: string): Promise<T> {
-  const res = await fetch(path, { cache: 'force-cache' });
+  // Use no-store to avoid serving stale JSON from cache after content updates
+  const res = await fetch(path, { cache: 'no-store' });
   if (!res.ok) throw new Error(`Failed to fetch ${path}`);
   return res.json() as Promise<T>;
 }
