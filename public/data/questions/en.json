@@ -2,14 +2,39 @@
   "metadata": {
     "version": "1.0.0",
     "totalQuestions": 24,
-    "categories": ["communication", "controle", "respect", "equite"],
+    "categories": [
+      "communication",
+      "controle",
+      "respect",
+      "equite"
+    ],
     "lastUpdated": "2025-08-24"
   },
   "categories": {
-    "communication": { "name": "Communication", "description": "How your boss communicates", "weight": 1, "icon": "message-square" },
-    "controle": { "name": "Control", "description": "Micromanagement & surveillance", "weight": 1, "icon": "scan" },
-    "respect": { "name": "Respect", "description": "Boundaries and behavior", "weight": 1, "icon": "heart" },
-    "equite": { "name": "Fairness", "description": "Equality and favoritism", "weight": 1, "icon": "scales" }
+    "communication": {
+      "name": "Communication",
+      "description": "How your boss communicates",
+      "weight": 1,
+      "icon": "message-square"
+    },
+    "controle": {
+      "name": "Control",
+      "description": "Micromanagement & surveillance",
+      "weight": 1,
+      "icon": "scan"
+    },
+    "respect": {
+      "name": "Respect",
+      "description": "Boundaries and behavior",
+      "weight": 1,
+      "icon": "heart"
+    },
+    "equite": {
+      "name": "Fairness",
+      "description": "Equality and favoritism",
+      "weight": 1,
+      "icon": "scales"
+    }
   },
   "questions": [
     {
@@ -17,11 +42,31 @@
       "category": "communication",
       "question": "Your boss messages you after 8pm...",
       "options": [
-        { "text": "Never, respects my life", "score": 0, "severity": "healthy" },
-        { "text": "Rarely, emergencies only", "score": 1, "severity": "acceptable" },
-        { "text": "Sometimes, apologizes after", "score": 2, "severity": "warning" },
-        { "text": "Often, expects availability", "score": 3, "severity": "toxic" },
-        { "text": "Daily, even weekends", "score": 4, "severity": "extreme" }
+        {
+          "text": "Never, respects my life",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Rarely, emergencies only",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Sometimes, apologizes after",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Often, expects availability",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Daily, even weekends",
+          "score": 4,
+          "severity": "extreme"
+        }
       ]
     },
     {
@@ -29,11 +74,31 @@
       "category": "respect",
       "question": "In meetings, when you propose an idea...",
       "options": [
-        { "text": "Listens and builds on it", "score": 0, "severity": "healthy" },
-        { "text": "Asks constructive questions", "score": 1, "severity": "acceptable" },
-        { "text": "Neutral, poker face", "score": 2, "severity": "warning" },
-        { "text": "Criticizes your ideas", "score": 3, "severity": "toxic" },
-        { "text": "Cuts you off or ignores", "score": 4, "severity": "extreme" }
+        {
+          "text": "Listens and builds on it",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Asks constructive questions",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Neutral, poker face",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Criticizes your ideas",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Cuts you off or ignores",
+          "score": 4,
+          "severity": "extreme"
+        }
       ]
     },
     {
@@ -41,11 +106,31 @@
       "category": "equite",
       "question": "Does your boss treat team members differently?",
       "options": [
-        { "text": "No, perfect fairness", "score": 0, "severity": "healthy" },
-        { "text": "Minor differences", "score": 1, "severity": "acceptable" },
-        { "text": "Visible light favoritism", "score": 2, "severity": "warning" },
-        { "text": "Clear favorites vs others", "score": 3, "severity": "toxic" },
-        { "text": "Open discrimination", "score": 4, "severity": "extreme" }
+        {
+          "text": "No, perfect fairness",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Minor differences",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Visible light favoritism",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Clear favorites vs others",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Open discrimination",
+          "score": 4,
+          "severity": "extreme"
+        }
       ]
     },
     {
@@ -53,11 +138,31 @@
       "category": "controle",
       "question": "Screens/activities monitoring...",
       "options": [
-        { "text": "Never, trusts you", "score": 0, "severity": "healthy" },
-        { "text": "Very rarely, curiosity", "score": 1, "severity": "acceptable" },
-        { "text": "Sometimes, discreetly", "score": 2, "severity": "warning" },
-        { "text": "Regularly, stands behind", "score": 3, "severity": "toxic" },
-        { "text": "Constantly, with software", "score": 4, "severity": "extreme" }
+        {
+          "text": "Never, trusts you",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Very rarely, curiosity",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Sometimes, discreetly",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Regularly, stands behind",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Constantly, with software",
+          "score": 4,
+          "severity": "extreme"
+        }
       ]
     },
     {
@@ -65,31 +170,640 @@
       "category": "respect",
       "question": "When you make a mistake...",
       "options": [
-        { "text": "Helps you understand & fix", "score": 0, "severity": "healthy" },
-        { "text": "Private constructive talk", "score": 1, "severity": "acceptable" },
-        { "text": "Mentions it factually", "score": 2, "severity": "warning" },
-        { "text": "Reproaches in public", "score": 3, "severity": "toxic" },
-        { "text": "Shouts and humiliates", "score": 4, "severity": "extreme" }
+        {
+          "text": "Helps you understand & fix",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Private constructive talk",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Mentions it factually",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Reproaches in public",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Shouts and humiliates",
+          "score": 4,
+          "severity": "extreme"
+        }
       ]
     },
-    {"id":"q6","category":"communication","question":"Does your boss provide clear, regular feedback?","options":[{"text":"Yes, with helpful examples","score":0,"severity":"healthy"},{"text":"Mostly, sometimes vague","score":1,"severity":"acceptable"},{"text":"Often unclear","score":2,"severity":"warning"},{"text":"Very critical without solutions","score":3,"severity":"toxic"},{"text":"Humiliating feedback","score":4,"severity":"extreme"}]},
-    {"id":"q7","category":"communication","question":"Does your boss change their mind without notice?","options":[{"text":"Rarely, informs ahead","score":0,"severity":"healthy"},{"text":"Sometimes, with reasons","score":1,"severity":"acceptable"},{"text":"Often, no context","score":2,"severity":"warning"},{"text":"Regularly, blames the team","score":3,"severity":"toxic"},{"text":"Constantly, total chaos","score":4,"severity":"extreme"}]},
-    {"id":"q8","category":"communication","question":"Is the written tone respectful?","options":[{"text":"Always","score":0,"severity":"healthy"},{"text":"Most of the time","score":1,"severity":"acceptable"},{"text":"Sometimes curt","score":2,"severity":"warning"},{"text":"Sarcastic or passive-aggressive","score":3,"severity":"toxic"},{"text":"Insulting / aggressive","score":4,"severity":"extreme"}]},
-    {"id":"q9","category":"communication","question":"Do they cut you off repeatedly?","options":[{"text":"No, lets me finish","score":0,"severity":"healthy"},{"text":"Rarely","score":1,"severity":"acceptable"},{"text":"Sometimes","score":2,"severity":"warning"},{"text":"Often","score":3,"severity":"toxic"},{"text":"Always, imposes their view","score":4,"severity":"extreme"}]},
-    {"id":"q10","category":"communication","question":"Do you receive contradictory information?","options":[{"text":"No, consistent messages","score":0,"severity":"healthy"},{"text":"Occasionally","score":1,"severity":"acceptable"},{"text":"Regularly","score":2,"severity":"warning"},{"text":"Often, creates confusion","score":3,"severity":"toxic"},{"text":"Constantly, impossible to follow","score":4,"severity":"extreme"}]},
-    {"id":"q11","category":"controle","question":"Do they ask to be cc’d on all emails?","options":[{"text":"No, only when useful","score":0,"severity":"healthy"},{"text":"Sometimes for context","score":1,"severity":"acceptable"},{"text":"Often, not necessary","score":2,"severity":"warning"},{"text":"Almost always","score":3,"severity":"toxic"},{"text":"Mandatory on everything","score":4,"severity":"extreme"}]},
-    {"id":"q12","category":"controle","question":"Do they check every detail of your work?","options":[{"text":"No, trust and autonomy","score":0,"severity":"healthy"},{"text":"Key points only","score":1,"severity":"acceptable"},{"text":"Often meticulous","score":2,"severity":"warning"},{"text":"Constant micromanagement","score":3,"severity":"toxic"},{"text":"Re-does your work","score":4,"severity":"extreme"}]},
-    {"id":"q13","category":"controle","question":"Do they require constant presence (video/office)?","options":[{"text":"No, flexible","score":0,"severity":"healthy"},{"text":"Sometimes as needed","score":1,"severity":"acceptable"},{"text":"Often requested","score":2,"severity":"warning"},{"text":"Demands ongoing surveillance","score":3,"severity":"toxic"},{"text":"Always, total control","score":4,"severity":"extreme"}]},
-    {"id":"q14","category":"controle","question":"Do they demand very frequent updates?","options":[{"text":"Reasonable regular check-ins","score":0,"severity":"healthy"},{"text":"A bit more than average","score":1,"severity":"acceptable"},{"text":"Several times a day","score":2,"severity":"warning"},{"text":"Hourly","score":3,"severity":"toxic"},{"text":"Every 10 minutes","score":4,"severity":"extreme"}]},
-    {"id":"q15","category":"controle","question":"Do they track your schedules/availability beyond work?","options":[{"text":"No, respects privacy","score":0,"severity":"healthy"},{"text":"Occasionally for planning","score":1,"severity":"acceptable"},{"text":"Often curious","score":2,"severity":"warning"},{"text":"Requests proof (screenshots/shares)","score":3,"severity":"toxic"},{"text":"Tracks your movements","score":4,"severity":"extreme"}]},
-    {"id":"q16","category":"respect","question":"Do they recognize your work?","options":[{"text":"Yes, regularly","score":0,"severity":"healthy"},{"text":"Sometimes","score":1,"severity":"acceptable"},{"text":"Rarely","score":2,"severity":"warning"},{"text":"Never, takes the credit","score":3,"severity":"toxic"},{"text":"Openly disparages results","score":4,"severity":"extreme"}]},
-    {"id":"q17","category":"respect","question":"Do they respect your working boundaries?","options":[{"text":"Always","score":0,"severity":"healthy"},{"text":"Most of the time","score":1,"severity":"acceptable"},{"text":"Sometimes not","score":2,"severity":"warning"},{"text":"Often not","score":3,"severity":"toxic"},{"text":"Never","score":4,"severity":"extreme"}]},
-    {"id":"q18","category":"respect","question":"Do they comment on your person (non-work)?","options":[{"text":"Never","score":0,"severity":"healthy"},{"text":"Rarely","score":1,"severity":"acceptable"},{"text":"Sometimes","score":2,"severity":"warning"},{"text":"Often","score":3,"severity":"toxic"},{"text":"Regularly offensive","score":4,"severity":"extreme"}]},
-    {"id":"q19","category":"respect","question":"Do they accept disagreement?","options":[{"text":"Yes, open to debate","score":0,"severity":"healthy"},{"text":"Mostly","score":1,"severity":"acceptable"},{"text":"Not much","score":2,"severity":"warning"},{"text":"Takes it as an attack","score":3,"severity":"toxic"},{"text":"Punishes disagreement","score":4,"severity":"extreme"}]},
-    {"id":"q20","category":"equite","question":"Do they distribute opportunities fairly?","options":[{"text":"Yes, clear criteria","score":0,"severity":"healthy"},{"text":"Mostly fair","score":1,"severity":"acceptable"},{"text":"Some visible bias","score":2,"severity":"warning"},{"text":"Regular favoritism","score":3,"severity":"toxic"},{"text":"Same people always favored","score":4,"severity":"extreme"}]},
-    {"id":"q21","category":"equite","question":"Are rules applied the same way to all?","options":[{"text":"Always","score":0,"severity":"healthy"},{"text":"Most of the time","score":1,"severity":"acceptable"},{"text":"Depends on the person","score":2,"severity":"warning"},{"text":"Double standards","score":3,"severity":"toxic"},{"text":"Rules tailored for favorites","score":4,"severity":"extreme"}]},
-    {"id":"q22","category":"equite","question":"Do they credit the right people for work?","options":[{"text":"Yes, consistently","score":0,"severity":"healthy"},{"text":"Often","score":1,"severity":"acceptable"},{"text":"Sometimes forgets","score":2,"severity":"warning"},{"text":"Takes others’ work","score":3,"severity":"toxic"},{"text":"Erases others’ merit","score":4,"severity":"extreme"}]},
-    {"id":"q23","category":"equite","question":"Are raises/bonuses given fairly?","options":[{"text":"Yes, transparent criteria","score":0,"severity":"healthy"},{"text":"Mostly fair","score":1,"severity":"acceptable"},{"text":"Notable bias","score":2,"severity":"warning"},{"text":"Open favoritism","score":3,"severity":"toxic"},{"text":"Arbitrary decisions","score":4,"severity":"extreme"}]},
-    {"id":"q24","category":"equite","question":"Do they make inappropriate jokes?","options":[{"text":"Never","score":0,"severity":"healthy"},{"text":"Very rarely","score":1,"severity":"acceptable"},{"text":"Sometimes","score":2,"severity":"warning"},{"text":"Often","score":3,"severity":"toxic"},{"text":"Regularly offensive","score":4,"severity":"extreme"}]}
+    {
+      "id": "q6",
+      "category": "communication",
+      "question": "Does your boss provide clear, regular feedback?",
+      "options": [
+        {
+          "text": "Yes, with helpful examples",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Mostly, sometimes vague",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Often unclear",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Very critical without solutions",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Humiliating feedback",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "category": "communication",
+      "question": "Does your boss change their mind without notice?",
+      "options": [
+        {
+          "text": "Rarely, informs ahead",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Sometimes, with reasons",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Often, no context",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Regularly, blames the team",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Constantly, total chaos",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "category": "communication",
+      "question": "Is the written tone respectful?",
+      "options": [
+        {
+          "text": "Always",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Most of the time",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Sometimes curt",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Sarcastic or passive-aggressive",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Insulting / aggressive",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "category": "communication",
+      "question": "Do they cut you off repeatedly?",
+      "options": [
+        {
+          "text": "No, lets me finish",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Rarely",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Sometimes",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Often",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Always, imposes their view",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "category": "communication",
+      "question": "Do you receive contradictory information?",
+      "options": [
+        {
+          "text": "No, consistent messages",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Occasionally",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Regularly",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Often, creates confusion",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Constantly, impossible to follow",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "category": "controle",
+      "question": "Do they ask to be cc’d on all emails?",
+      "options": [
+        {
+          "text": "No, only when useful",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Sometimes for context",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Often, not necessary",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Almost always",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Mandatory on everything",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "category": "controle",
+      "question": "Do they check every detail of your work?",
+      "options": [
+        {
+          "text": "No, trust and autonomy",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Key points only",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Often meticulous",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Constant micromanagement",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Re-does your work",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "category": "controle",
+      "question": "Do they require constant presence (video/office)?",
+      "options": [
+        {
+          "text": "No, flexible",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Sometimes as needed",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Often requested",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Demands ongoing surveillance",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Always, total control",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "category": "controle",
+      "question": "Do they demand very frequent updates?",
+      "options": [
+        {
+          "text": "Reasonable regular check-ins",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "A bit more than average",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Several times a day",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Hourly",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Every 10 minutes",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "category": "controle",
+      "question": "Do they track your schedules/availability beyond work?",
+      "options": [
+        {
+          "text": "No, respects privacy",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Occasionally for planning",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Often curious",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Requests proof (screenshots/shares)",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Tracks your movements",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "category": "respect",
+      "question": "Do they recognize your work?",
+      "options": [
+        {
+          "text": "Yes, regularly",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Sometimes",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Rarely",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Never, takes the credit",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Openly disparages results",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "category": "respect",
+      "question": "Do they respect your working boundaries?",
+      "options": [
+        {
+          "text": "Always",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Most of the time",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Sometimes not",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Often not",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Never",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "category": "respect",
+      "question": "Do they comment on your person (non-work)?",
+      "options": [
+        {
+          "text": "Never",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Rarely",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Sometimes",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Often",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Regularly offensive",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "category": "respect",
+      "question": "Do they accept disagreement?",
+      "options": [
+        {
+          "text": "Yes, open to debate",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Mostly",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Not much",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Takes it as an attack",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Punishes disagreement",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "category": "equite",
+      "question": "Do they distribute opportunities fairly?",
+      "options": [
+        {
+          "text": "Yes, clear criteria",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Mostly fair",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Some visible bias",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Regular favoritism",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Same people always favored",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "category": "equite",
+      "question": "Are rules applied the same way to all?",
+      "options": [
+        {
+          "text": "Always",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Most of the time",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Depends on the person",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Double standards",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Rules tailored for favorites",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "category": "equite",
+      "question": "Do they credit the right people for work?",
+      "options": [
+        {
+          "text": "Yes, consistently",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Often",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Sometimes forgets",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Takes others’ work",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Erases others’ merit",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "category": "equite",
+      "question": "Are raises/bonuses given fairly?",
+      "options": [
+        {
+          "text": "Yes, transparent criteria",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Mostly fair",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Notable bias",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Open favoritism",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Arbitrary decisions",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "category": "equite",
+      "question": "Do they make inappropriate jokes?",
+      "options": [
+        {
+          "text": "Never",
+          "score": 0,
+          "severity": "healthy"
+        },
+        {
+          "text": "Very rarely",
+          "score": 1,
+          "severity": "acceptable"
+        },
+        {
+          "text": "Sometimes",
+          "score": 2,
+          "severity": "warning"
+        },
+        {
+          "text": "Often",
+          "score": 3,
+          "severity": "toxic"
+        },
+        {
+          "text": "Regularly offensive",
+          "score": 4,
+          "severity": "extreme"
+        }
+      ]
+    }
   ]
 }
